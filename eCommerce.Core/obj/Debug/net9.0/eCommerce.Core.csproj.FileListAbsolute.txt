@@ -1,0 +1,12 @@
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Core\bin\Debug\net9.0\eCommerce.Core.deps.json
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Core\bin\Debug\net9.0\eCommerce.Core.dll
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Core\bin\Debug\net9.0\eCommerce.Core.pdb
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Core\obj\Debug\net9.0\eCommerce.Core.csproj.AssemblyReference.cache
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Core\obj\Debug\net9.0\eCommerce.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Core\obj\Debug\net9.0\eCommerce.Core.AssemblyInfoInputs.cache
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Core\obj\Debug\net9.0\eCommerce.Core.AssemblyInfo.cs
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Core\obj\Debug\net9.0\eCommerce.Core.csproj.CoreCompileInputs.cache
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Core\obj\Debug\net9.0\eCommerce.Core.dll
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Core\obj\Debug\net9.0\refint\eCommerce.Core.dll
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Core\obj\Debug\net9.0\eCommerce.Core.pdb
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Core\obj\Debug\net9.0\ref\eCommerce.Core.dll

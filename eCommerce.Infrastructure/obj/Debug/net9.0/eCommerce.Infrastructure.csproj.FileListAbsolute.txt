@@ -1,0 +1,15 @@
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Infrastructure\bin\Debug\net9.0\eCommerce.Infrastructure.deps.json
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Infrastructure\bin\Debug\net9.0\eCommerce.Infrastructure.dll
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Infrastructure\bin\Debug\net9.0\eCommerce.Infrastructure.pdb
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Infrastructure\bin\Debug\net9.0\eCommerce.Core.dll
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Infrastructure\bin\Debug\net9.0\eCommerce.Core.pdb
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Infrastructure\obj\Debug\net9.0\eCommerce.Infrastructure.csproj.AssemblyReference.cache
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Infrastructure\obj\Debug\net9.0\eCommerce.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Infrastructure\obj\Debug\net9.0\eCommerce.Infrastructure.AssemblyInfoInputs.cache
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Infrastructure\obj\Debug\net9.0\eCommerce.Infrastructure.AssemblyInfo.cs
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Infrastructure\obj\Debug\net9.0\eCommerce.Infrastructure.csproj.CoreCompileInputs.cache
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Infrastructure\obj\Debug\net9.0\eCommerc.0C272DDA.Up2Date
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Infrastructure\obj\Debug\net9.0\eCommerce.Infrastructure.dll
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Infrastructure\obj\Debug\net9.0\refint\eCommerce.Infrastructure.dll
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Infrastructure\obj\Debug\net9.0\eCommerce.Infrastructure.pdb
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\eCommerce.API\eCommerce.Infrastructure\obj\Debug\net9.0\ref\eCommerce.Infrastructure.dll
